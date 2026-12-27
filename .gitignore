@@ -1,5 +1,6 @@
 venv/
+.venv/
 __pycache__/
-*.pyc
-jobs.db
-.env
+*.db
+credentials.json
+token.json
